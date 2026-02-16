@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / IDE (root workspace only; subprojects have their own)
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local env and logs at root
+.env
+.env.*
+!.env.example
+*.log
+
+# Optional backup folders if submodules were replaced
+*-backup
+*.bak

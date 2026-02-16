@@ -1,0 +1,6 @@
+[submodule "eval-back"]
+	path = eval-back
+	url = git@github.com:egaeus/eval-backend.git
+[submodule "eval-front"]
+	path = eval-front
+	url = git@github.com:egaeus/eval-frontend.git

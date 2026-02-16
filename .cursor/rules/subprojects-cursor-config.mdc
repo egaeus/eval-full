@@ -1,0 +1,27 @@
+---
+description: Usar solo la config de Cursor del subproyecto correspondiente (backend vs frontend)
+alwaysApply: true
+---
+
+# Configuración de Cursor por subproyecto
+
+Este repositorio contiene dos subproyectos independientes, cada uno con su propio repositorio, reglas, skills y comandos de Cursor.
+
+## Backend (`eval-back/`)
+
+- **Cambios en backend**: cualquier edición, refactor o decisión en archivos dentro de `eval-back/` debe hacerse **solo** siguiendo la configuración de Cursor de ese proyecto.
+- Usar las **rules**, **skills** y **commands** definidos en `eval-back/.cursor/`.
+- No aplicar reglas, convenciones ni comandos del frontend ni del repo raíz cuando el contexto sea backend.
+
+## Frontend (`eval-front/`)
+
+- **Cambios en frontend**: cualquier edición, refactor o decisión en archivos dentro de `eval-front/` debe hacerse **solo** siguiendo la configuración de Cursor de ese proyecto.
+- Usar las **rules**, **skills** y **commands** definidos en `eval-front/.cursor/`.
+- No aplicar reglas, convenciones ni comandos del backend ni del repo raíz cuando el contexto sea frontend.
+
+## Resumen
+
+| Área      | Ruta            | Config Cursor a usar     |
+| --------- | --------------- | ------------------------ |
+| Backend   | `eval-back/`    | `eval-back/.cursor/`     |
+| Frontend  | `eval-front/`   | `eval-front/.cursor/`    |
